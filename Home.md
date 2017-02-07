@@ -1,2 +1,2 @@
-Welcome to the test wiki!\n
+Welcome to the test wiki!<br>
 testtes tt est test test!
